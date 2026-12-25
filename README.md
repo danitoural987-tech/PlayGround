@@ -1,5 +1,13 @@
 # PlayGround
 
+## COURTSIDE — Basketball Career Simulator
+
+A text-first career game about making one decision every offseason and seeing where it takes you: the EuroLeague, Spain’s ACB, or the NBA.
+
+### Play
+
+Open `index.html` in a browser, or run `./start.sh` in the provided runtime. Create a player, choose a starting league, then select one of three offseason paths each year. Choices affect your overall rating, club, and season outcomes. Your career saves automatically in the browser; use **New Career** to start over.
+
 <!-- omgithub:readme:start -->
 ## 🚀 Build, play, and remix with OMGithub
 
